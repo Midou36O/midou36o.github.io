@@ -36,3 +36,9 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://kit.svelte.dev/docs/adapters) for your target environment.
+
+## Dependency maintenance
+
+Use the pnpm version pinned in `package.json` to install dependencies with `pnpm install --frozen-lockfile`.
+Run `pnpm audit` after dependency updates. The workspace override keeps transitive
+`minimatch` dependencies on patched releases; the lockfile also pins patched `cross-spawn`.
